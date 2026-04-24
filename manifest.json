@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini URL Launcher",
+  "version": "1.0.0",
+  "description": "Pass a prompt to Gemini via the ?q= URL parameter and auto-submit it.",
+  "icons": {
+    "16": "logo/icon16.png",
+    "48": "logo/icon48.png",
+    "128": "logo/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://gemini.google.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
